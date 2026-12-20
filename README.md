@@ -65,8 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0441-arranging-coins](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0441-arranging-coins) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0036-valid-sudoku) |
+## Math
+|  |
+| ------- |
+| [0441-arranging-coins](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0441-arranging-coins) |
 <!---LeetCode Topics End-->

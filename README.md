@@ -7,12 +7,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0217-contains-duplicate) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0290-word-pattern) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0451-sort-characters-by-frequency) |
@@ -21,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0217-contains-duplicate) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## Counting
@@ -52,4 +55,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0451-sort-characters-by-frequency) |
+## Two Pointers
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->

@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1470-shuffle-the-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1929-concatenation-of-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## Sorting
 |  |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## String
 |  |
@@ -79,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0441-arranging-coins](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0441-arranging-coins) |
+| [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
 ## Simulation
 |  |
 | ------- |

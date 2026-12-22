@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0036-valid-sudoku) |
 | [0118-pascals-triangle](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0118-pascals-triangle) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0409-longest-palindrome) |
 ## Heap (Priority Queue)
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0027-remove-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0905-sort-array-by-parity) |

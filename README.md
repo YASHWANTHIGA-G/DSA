@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0482-license-key-formatting) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 ## Queue
 |  |
 | ------- |

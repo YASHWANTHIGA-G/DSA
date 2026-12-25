@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0482-license-key-formatting) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0455-assign-cookies) |
+| [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0118-pascals-triangle) |
+| [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Quicksort
 |  |
 | ------- |
@@ -207,4 +210,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Stack
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->

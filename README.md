@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
 | [1189-maximum-number-of-balloons](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
 | [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## Sorting
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 | [1189-maximum-number-of-balloons](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1408-string-matching-in-an-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1408-string-matching-in-an-array) |
+| [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
 ## Queue
 |  |
 | ------- |

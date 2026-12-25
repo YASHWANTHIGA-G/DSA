@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0482-license-key-formatting](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0482-license-key-formatting) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
 ## Queue
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0905-sort-array-by-parity) |
+| [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |

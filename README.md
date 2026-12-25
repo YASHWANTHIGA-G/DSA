@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0724-find-pivot-index) |
 | [0888-fair-candy-swap](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0905-sort-array-by-parity) |
+| [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
 | [0977-squares-of-a-sorted-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0888-fair-candy-swap) |
+| [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
 | [2248-intersection-of-multiple-arrays](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2248-intersection-of-multiple-arrays) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0521-longest-uncommon-subsequence-i](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
+| [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
 ## Queue
 |  |
 | ------- |

@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0905-sort-array-by-parity) |
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
+| [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
+| [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 ## Queue
 |  |
 | ------- |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0905-sort-array-by-parity) |
 | [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
+| [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |

@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0482-license-key-formatting](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0482-license-key-formatting) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0830-positions-of-large-groups](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0830-positions-of-large-groups) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0925-long-pressed-name](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |

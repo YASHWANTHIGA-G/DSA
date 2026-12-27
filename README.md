@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1408-string-matching-in-an-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1408-string-matching-in-an-array) |
+| [1417-reformat-the-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1417-reformat-the-string) |
 | [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
 | [1556-thousand-separator](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1556-thousand-separator) |
 | [1668-maximum-repeating-substring](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1668-maximum-repeating-substring) |

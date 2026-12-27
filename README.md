@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1408-string-matching-in-an-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1408-string-matching-in-an-array) |
 | [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
+| [1556-thousand-separator](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1556-thousand-separator) |
 ## Queue
 |  |
 | ------- |

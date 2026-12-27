@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-string-matching-in-an-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1408-string-matching-in-an-array) |
 | [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
 | [1556-thousand-separator](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1556-thousand-separator) |
+| [1668-maximum-repeating-substring](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1668-maximum-repeating-substring) |
 ## Queue
 |  |
 | ------- |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0118-pascals-triangle) |
 | [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
+| [1668-maximum-repeating-substring](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1668-maximum-repeating-substring) |
 ## Quicksort
 |  |
 | ------- |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0459-repeated-substring-pattern) |
 | [1408-string-matching-in-an-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1408-string-matching-in-an-array) |
+| [1668-maximum-repeating-substring](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1668-maximum-repeating-substring) |
 ## Z Algorithm
 |  |
 | ------- |

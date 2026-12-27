@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 | [1189-maximum-number-of-balloons](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1189-maximum-number-of-balloons) |
+| [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1408-string-matching-in-an-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1408-string-matching-in-an-array) |
 | [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
 | [1556-thousand-separator](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1556-thousand-separator) |

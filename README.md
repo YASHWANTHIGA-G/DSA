@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1556-thousand-separator](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1556-thousand-separator) |
 | [1668-maximum-repeating-substring](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1668-maximum-repeating-substring) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [3174-clear-digits](https://github.com/YASHWANTHIGA-G/DSA/tree/master/3174-clear-digits) |
 ## Queue
 |  |
 | ------- |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1929-concatenation-of-array) |
+| [3174-clear-digits](https://github.com/YASHWANTHIGA-G/DSA/tree/master/3174-clear-digits) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0678-valid-parenthesis-string) |
+| [3174-clear-digits](https://github.com/YASHWANTHIGA-G/DSA/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
 | ------- |

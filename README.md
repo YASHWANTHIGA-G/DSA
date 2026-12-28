@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1496-path-crossing](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1496-path-crossing) |
 | [1556-thousand-separator](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1556-thousand-separator) |
 | [1668-maximum-repeating-substring](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1668-maximum-repeating-substring) |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/YASHWANTHIGA-G/DSA/tree/master/2710-remove-trailing-zeros-from-a-string) |
 ## Queue
 |  |
 | ------- |

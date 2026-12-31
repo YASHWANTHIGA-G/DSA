@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1037-valid-boomerang](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1037-valid-boomerang) |
 | [1089-duplicate-zeros](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1089-duplicate-zeros) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0441-arranging-coins](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/YASHWANTHIGA-G/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [1037-valid-boomerang](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1037-valid-boomerang) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1512-number-of-good-pairs) |
@@ -261,5 +263,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [1037-valid-boomerang](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1037-valid-boomerang) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/YASHWANTHIGA-G/DSA/tree/master/1232-check-if-it-is-a-straight-line) |
 <!---LeetCode Topics End-->
